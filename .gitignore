@@ -1,0 +1,47 @@
+# Owner-only working notes (publication plan, checklists) - never publish
+_owner/
+
+# Demo videos are uploaded as GitHub Release assets, not committed
+*.mp4
+*.mov
+*.webm
+
+# Settings exports and other local data
+*.json
+*.pdf.bak
+
+# Application source must never be added to this portfolio repository
+index.html
+app.js
+styles.css
+signature.html
+tests/
+CLAUDE.md
+PROJECT_REQUIREMENTS.md
+
+# Secrets and environment files
+.env
+.env.*
+*.pem
+*.key
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.log
+node_modules/
+
+# Local release assets (uploaded to GitHub Releases, never committed)
+release-assets/
+
+# Raw voice recordings (private)
+*.m4a
+*.wav
+*.aiff
+*.mp3
+*.aifc
+voice-recordings/
+*.tmp
