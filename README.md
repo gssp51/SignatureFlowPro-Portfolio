@@ -18,9 +18,22 @@ A browser-based solution for generating reusable, customizable HTML email signat
 
 ## Demonstration video
 
-<!-- VIDEO -->
-The demo videos are published as assets of the **v1.0.0** GitHub Release.
-<!-- /VIDEO -->
+### Watch the Complete Demo - Personally Narrated
+
+[![SignatureFlow Pro: Complete Demo, personally narrated](assets/video-posters/signatureflowpro-demo-poster.png)](https://github.com/gssp51/SignatureFlowPro-Portfolio/releases/download/v1.0.0/SignatureFlowPro-Complete-Demo-Final.mp4)
+
+A captioned recording of the **working application**, narrated in my own voice. I walk through the business requirement, the client-side architecture, email-compatible HTML, the rich HTML clipboard, validation, JSON import/export and the testing behind each feature.
+
+- About **3 minutes 24 seconds**, Full HD 1080p, MP4 (12.8 MB)
+- Narration: the developer's own recorded voice, not AI-generated
+- **[Download / watch the narrated demo (MP4)](https://github.com/gssp51/SignatureFlowPro-Portfolio/releases/download/v1.0.0/SignatureFlowPro-Complete-Demo-Final.mp4)**
+
+### Alternative Demo - Captions Only
+
+The same application footage with on-screen captions and no audio: about 2 minutes 17 seconds, 1080p, MP4 (5.4 MB).
+**[Download / watch the captions-only demo (MP4)](https://github.com/gssp51/SignatureFlowPro-Portfolio/releases/download/v1.0.0/SignatureFlowPro-Demo.mp4)**
+
+Both videos are attached to the [v1.0.0 release](https://github.com/gssp51/SignatureFlowPro-Portfolio/releases/tag/v1.0.0). Clicking a link downloads the MP4 file to play in any video player. Narration outline: [docs/Personal-Voice-Narration-Script.md](docs/Personal-Voice-Narration-Script.md). All data shown is fictional; the videos contain no email-client footage.
 
 ---
 
